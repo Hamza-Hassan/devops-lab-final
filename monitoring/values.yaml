@@ -1,0 +1,15 @@
+alertmanager:
+  enabled: false
+
+prometheus:
+  service:
+    type: NodePort
+    nodePort: 30090
+  prometheusSpec:
+    retention: 1d
+
+grafana:
+  adminPassword: "admin123"
+  service:
+    type: NodePort
+    nodePort: 30300
