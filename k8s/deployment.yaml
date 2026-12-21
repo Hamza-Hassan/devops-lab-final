@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: task-tracker
-          image: YOUR_DOCKERHUB_USERNAME/devops-task-tracker:v1
+          image: hamza1905/devops-task-tracker:v1
           ports:
             - containerPort: 80
           resources:
